@@ -1,0 +1,1 @@
+He seguido las explicaciones de la clase en base al archivo de videojuegos. He creado el dashboard con las tablas dinamicas y posteriormente le he añadido la función de poder actualizarse dando click en cada año para ver las estatisticas de venta por géneros en cada año y saber la tendencia que han tenido.
